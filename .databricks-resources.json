@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "type": "schema",
+      "name": "claudecatalog.raw",
+      "id": "claudecatalog.raw",
+      "created_at": "2026-05-07T07:32:22.528786+00:00",
+      "updated_at": "2026-05-07T07:32:22.528786+00:00"
+    },
+    {
+      "type": "job",
+      "name": "ingest-csv-to-delta",
+      "id": "383267618658387",
+      "created_at": "2026-05-07T19:38:13.219553+00:00",
+      "updated_at": "2026-05-07T19:38:13.219553+00:00"
+    }
+  ]
+}
